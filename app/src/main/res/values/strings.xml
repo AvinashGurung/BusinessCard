@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyFourthProjec</string>
+    <string name="name_text">Avinash Gurung</string>
+    <string name="education_text">Android Developer</string>
+    <string name="mobile_number">+977 9765819147</string>
+    <string name="share">"@AndroidDeveloper"</string>
+    <string name="email">"avinashgurung774@gmail.com"</string>
+
+</resources>
